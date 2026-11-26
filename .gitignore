@@ -59,3 +59,17 @@ gateway_sessions.db
 # Capstone evaluation documents: kept local, not published
 eval files/
 CODE_REVIEW_2026-07-15.md
+
+# Local research material and personal notes: not published
+papers/
+reference_papers.xlsx
+CODE_REVIEW_*.md
+UNDERSTANDING_AARAVS_CODE.md
+
+# Superseded drafts (the current paper is ijis/)
+/paper_draft.tex
+/methodology.tex
+ijis/overleaf_snippet/
+
+# Paper source: kept local until submission
+ijis/
